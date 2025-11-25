@@ -1,0 +1,29 @@
+/* Custom overrides for your Reveal.js deck */
+
+:root {
+  --r-main-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --r-heading-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --r-link-color: #4fd1c5;
+  --r-link-color-hover: #81e6d9;
+}
+
+.reveal {
+  font-size: 30px;
+}
+
+.reveal h1 {
+  font-size: 2.4em;
+}
+
+.reveal h2 {
+  font-size: 1.8em;
+}
+
+.reveal h3 {
+  font-size: 1.4em;
+}
+
+.reveal section img {
+  max-height: 60vh;
+  border-radius: 8px;
+}

@@ -1,0 +1,59 @@
+# Basic talk identity
+id: "my-talk-id"
+title: "Your Talk Title"
+subtitle: "Optional subtitle or tagline"
+description: >
+  A short description of the talk. One or two sentences explaining what the
+  presentation covers and who it's for.
+
+# Speaker information
+speaker:
+  name: "Your Name"
+  handle: "@your_handle"
+  email: "you@example.com"
+  website: "https://your-site.example"
+  affiliation: "Optional – company, organisation, or independent"
+
+# Event details (optional if not event-driven)
+event:
+  name: "Conference or meetup name"
+  location: "City / Country or Online"
+  date: "2025-01-01"
+  session_type: "Talk"   # Talk / Workshop / Lightning / Keynote
+  duration_minutes: 30
+
+# Status lifecycle of the deck
+status:
+  stage: "draft"          # draft / review / delivered / archived
+  version: "1.0.0"
+  last_updated: "2025-01-01"
+
+# Tags for discoverability
+tags:
+  - security
+  - containers
+  - tooling
+  - revealjs
+  - technical-presentation
+
+# Associated assets
+assets:
+  slides_md: "slides.md"
+  html_entry: "index.html"
+  custom_css: "assets/css/custom.css"
+  images_dir: "assets/img/"
+  pdf_export: "exports/your-talk.pdf"     # optional
+  recording: "https://youtube.com/..."     # optional link
+
+# Deployment info (for GitHub Pages or static hosting)
+deployment:
+  hosted_on: "github-pages"   # github-pages / netlify / vercel / locally-hosted
+  url: "https://your-username.github.io/presentation-your-talk/"
+
+# Notes for future-you
+notes: >
+  Add any preparation notes here, such as:
+  - rehearsal reminders
+  - demo dependencies
+  - required equipment (clicker, HDMI adapter, etc.)
+  - follow-up tasks after delivery

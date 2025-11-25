@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Reveal.js Presentation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Reveal.js core styles -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css">
+  <!-- Theme (dark) -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/black.css" id="theme">
+
+  <!-- Code syntax highlighting -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/plugin/highlight/monokai.css">
+
+  <!-- Custom overrides -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <!-- Printing and PDF exports -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/print/paper.css" media="print">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <!--
+        This section tells Reveal.js to load slides from slides.md.
+        The separators are:
+          ---   new horizontal slide
+          --    new vertical (nested) slide
+          Note: speaker notes
+      -->
+      <section
+        data-markdown="slides.md"
+        data-separator="^---$"
+        data-separator-vertical="^--$"
+        data-separator-notes="^Note:"
+      ></section>
+    </div>
+  </div>
+
+  <!-- Reveal.js core -->
+  <script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+  <!-- Plugins -->
+  <script src="https://unpkg.com/reveal.js/plugin/markdown/markdown.js"></script>
+  <script src="https://unpkg.com/reveal.js/plugin/notes/notes.js"></script>
+  <script src="https://unpkg.com/reveal.js/plugin/highlight/highlight.js"></script>
+
+  <script>
+    // More info about initialization & config:
+    // - https://revealjs.com/initialization/
+    // - https://revealjs.com/config/
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      center: true,
+      transition: 'slide', // none/fade/slide/convex/concave/zoom
+
+      // Learn about plugins: https://revealjs.com/plugins/
+      plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+    });
+  </script>
+</body>
+</html>
